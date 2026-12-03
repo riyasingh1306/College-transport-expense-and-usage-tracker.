@@ -1,0 +1,6 @@
+trip_id,date,student_name,from_location,to_location,transport_mode,distance_km,expense,purpose
+1,2026-11-03,Student A,Hostel,Bennett University,College Bus,8.5,25,College
+2,2026-11-04,Student A,Hostel,Bennett University,Auto,8.5,110,College
+3,2026-11-05,Student B,Metro Station,Bennett University,Auto,3.0,60,College
+4,2026-11-06,Student A,Bennett University,Hostel,College Bus,8.5,25,Return
+5,2026-11-07,Student C,Hostel,Bennett University,Bike,8.5,35,College
